@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HTML - Wikipedia</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Georgia, serif;
+      background-color: #f8f9fa;
+      color: #202122;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #ffffff;
+      padding: 10px 20px;
+      border-bottom: 1px solid #a2a9b1;
+    }
+
+    .logo {
+      font-weight: bold;
+      font-size: 24px;
+      color: #000;
+    }
+
+    .search-container {
+      display: flex;
+      align-items: center;
+    }
+
+    .search-input {
+      padding: 6px;
+      font-size: 16px;
+      border: 1px solid #a2a9b1;
+      border-radius: 4px 0 0 4px;
+      width: 220px;
+    }
+
+    .search-button {
+      padding: 6px 10px;
+      background-color: #f8f9fa;
+      border: 1px solid #a2a9b1;
+      border-left: none;
+      cursor: pointer;
+      border-radius: 0 4px 4px 0;
+    }
+
+    .container {
+      display: flex;
+      padding: 20px;
+    }
+
+    .sidebar {
+      width: 200px;
+      padding-right: 20px;
+    }
+
+    .sidebar a {
+      display: block;
+      padding: 5px 0;
+      color: #0645ad;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .sidebar a:hover {
+      text-decoration: underline;
+    }
+
+    .content {
+      flex: 1;
+      background-color: #ffffff;
+      padding: 20px;
+      border: 1px solid #a2a9b1;
+    }
+
+    .infobox {
+      float: right;
+      width: 300px;
+      margin: 0 0 20px 20px;
+      font-size: 90%;
+      border: 1px solid #a2a9b1;
+      background-color: #f8f9fa;
+      padding: 10px;
+    }
+
+    .infobox img {
+      width: 100%;
+      height: auto;
+      display: block;
+      margin-bottom: 10px;
+    }
+
+    .infobox th {
+      background-color: #cedff2;
+      padding: 6px;
+      text-align: left;
+    }
+
+    .infobox td {
+      padding: 6px;
+      border-top: 1px solid #a2a9b1;
+    }
+
+    h1 {
+      font-size: 2.2em;
+      border-bottom: 1px solid #a2a9b1;
+      padding-bottom: 0.3em;
+    }
+
+    h2 {
+      font-size: 1.6em;
+      border-bottom: 1px solid #c8ccd1;
+      padding-bottom: 0.2em;
+      margin-top: 2em;
+    }
+
+    p {
+      line-height: 1.6;
+    }
+
+    code {
+      background-color: #f0f0f0;
+      padding: 2px 4px;
+      font-family: Consolas, monospace;
+      font-size: 90%;
+    }
+
+    .clear {
+      clear: both;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header with logo and search bar -->
+  <header>
+    <div class="logo">Wikipedia</div>
+    <div class="search-container">
+      <input type="text" class="search-input" placeholder="Search Wikipedia">
+      <button class="search-button">🔍</button>
+    </div>
+  </header>
+
+  <!-- Main layout: sidebar + content -->
+  <div class="container">
+    <nav class="sidebar">
+      <a href="#">Main page</a>
+      <a href="#">Contents</a>
+      <a href="#">Current events</a>
+      <a href="#">Random article</a>
+      <a href="#">About Wikipedia</a>
+      <a href="#">Contact us</a>
+    </nav>
+
+    <main class="content">
+      <h1>HTML</h1>
+
+      <!-- Infobox -->
+      <div class="infobox">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg" alt="HTML5 Logo">
+        <table>
+          <tr><th colspan="2">Filename extension</th></tr>
+          <tr><td colspan="2">.html, .htm</td></tr>
+          <tr><th>Internet media type</th><td>text/html</td></tr>
+          <tr><th>Type code</th><td>TEXT</td></tr>
+          <tr><th>Developed by</th><td>WHATWG</td></tr>
+          <tr><th>Initial release</th><td>1993</td></tr>
+          <tr><th>Latest release</th><td>Living Standard</td></tr>
+          <tr><th>Container for</th><td>HTML elements</td></tr>
+          <tr><th>Contained by</th><td>Web browser</td></tr>
+          <tr><th>Extended from</th><td>SGML</td></tr>
+        </table>
+      </div>
+
+      <!-- Main content -->
+      <p><strong>HyperText Markup Language</strong> (<strong>HTML</strong>) is the standard markup language for documents designed to be displayed in a web browser. It defines the content and structure of web content. It is often assisted by technologies such as Cascading Style Sheets (CSS) and scripting languages such as JavaScript.</p>
+
+      <p>Web browsers receive HTML documents from a web server or from local storage and render the documents into multimedia web pages. HTML describes the structure of a web page semantically and originally included cues for its appearance.</p>
+
+      <p>HTML elements are the building blocks of HTML pages. With HTML constructs, images and other objects such as interactive forms may be embedded into the rendered page. HTML provides a means to create structured documents by denoting structural semantics for text such as headings, paragraphs, lists, links, quotes, and other items. HTML elements are delineated by tags, written using angle brackets. Tags such as <code>&lt;img /&gt;</code> and <code>&lt;input /&gt;</code> introduce content into the page directly. Other tags such as <code>&lt;p&gt;</code> surround and provide information about document text and may include sub-element tags. Browsers do not display the HTML tags but use them to interpret the content of the page.</p>
+
+      <p>HTML can embed programs written in a scripting language such as JavaScript, which affects the behavior and content of web pages. Inclusion of CSS defines the look and layout of content. The World Wide Web Consortium (W3C), formerly maintained both the HTML and CSS standards, along with the Web Hypertext Application Technology Working Group (WHATWG).</p>
+
+      <div class="clear"></div>
+
+      <h2>History</h2>
+
+      <p>In 1980, physicist Tim Berners-Lee, a contractor at CERN, proposed and prototyped <a href="https://en.wikipedia.org/wiki/ENQUIRE">ENQUIRE</a>, a system for CERN researchers to use and share documents. In 1989, Berners-Lee wrote a memo proposing an Internet-based hypertext system. Berners-Lee specified HTML and wrote the browser and server software in late 1990. That year, Berners-Lee and CERN data systems engineer Robert Cailliau collaborated on a joint request for funding, but the project was not formally adopted by CERN.</p>
+
+      <p>Berners-Lee published the first publicly available description of HTML in 1991, titled "HTML Tags", which described 18 elements comprising the initial, relatively simple design of HTML. Eleven of these elements still exist in HTML5.</p>
+
+      <p>HTML was first released as a specification in June 1993, as an Internet Engineering Task Force (IETF) draft. This draft expired in 1994, but it led to the creation of HTML 2.0, published in 1995. HTML 3.2 and HTML 4.01 were published by the W3C in 1997 and 1999 respectively, adding features and standardizing browser behavior.</p>
+
+      <p>In 2000, HTML became an international standard (ISO/IEC 15445:2000). HTML5 began development in 2004 by the WHATWG, and became a W3C Recommendation in 2014. Since 2019, the HTML Living Standard has been maintained by WHATWG, while W3C has ceased publishing its own separate version.</p>
+    </main>
+  </div>
+
+</body>
+</html>
+

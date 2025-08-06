@@ -1,0 +1,118 @@
+Irctc ticket booking
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>IRCTC Ticket Booking</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #e6f2ff;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      width: 500px;
+      margin: 50px auto;
+      background-color: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      text-align: center;
+      color: #004080;
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    .btn-group {
+      margin-top: 20px;
+      text-align: center;
+    }
+
+    input[type="submit"], input[type="reset"] {
+      width: 45%;
+      background-color: #004080;
+      color: white;
+      border: none;
+      padding: 10px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin: 5px;
+    }
+
+    input[type="submit"]:hover,
+    input[type="reset"]:hover {
+      background-color: #0059b3;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h2>IRCTC Ticket Booking Form</h2>
+    <form>
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" required>
+
+      <label for="age">Age:</label>
+      <input type="number" id="age" required>
+
+      <label for="gender">Gender:</label>
+      <select id="gender" required>
+        <option value="">--Select--</option>
+        <option>Male</option>
+        <option>Female</option>
+        <option>Other</option>
+      </select>
+
+      <label for="from">From Station:</label>
+      <input type="text" id="from" required>
+
+      <label for="to">To Station:</label>
+      <input type="text" id="to" required>
+
+      <label for="date">Date of Journey:</label>
+      <input type="date" id="date" required>
+
+      <label for="class">Class:</label>
+      <select id="class" required>
+        <option value="">--Select--</option>
+        <option>General</option>
+        <option>Sleeper (SL)</option>
+        <option>AC 3 Tier (3A)</option>
+        <option>AC 2 Tier (2A)</option>
+        <option>First AC (1A)</option>
+      </select>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" required>
+
+      <label for="phone">Mobile Number:</label>
+      <input type="tel" id="phone" required>
+
+      <div class="btn-group">
+        <input type="submit" value="Book Ticket">
+        <input type="reset" value="Clear">
+      </div>
+    </form>
+  </div>
+
+</body>
+</html>
